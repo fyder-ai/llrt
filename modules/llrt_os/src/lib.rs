@@ -252,7 +252,7 @@ mod tests {
         test_async_with(|ctx| {
             Box::pin(async move {
                 run_test_return_number(&ctx, "availableParallelism", |result| {
-                    assert!(result.is_number()); // platform dependant
+                    assert!(result.is_number()); // platform dependent
                 })
                 .await;
             })
@@ -265,7 +265,7 @@ mod tests {
         test_async_with(|ctx| {
             Box::pin(async move {
                 run_test_return_string(&ctx, "type", true, |result| {
-                    assert!(!result.is_empty()); // platform dependant
+                    assert!(!result.is_empty()); // platform dependent
                 })
                 .await;
             })
@@ -323,7 +323,7 @@ mod tests {
         test_async_with(|ctx| {
             Box::pin(async move {
                 run_test_return_number(&ctx, "freemem", |result| {
-                    assert!(result.is_number()); // platform dependant
+                    assert!(result.is_number()); // platform dependent
                 })
                 .await;
             })
@@ -336,7 +336,7 @@ mod tests {
         test_async_with(|ctx| {
             Box::pin(async move {
                 run_test_return_string(&ctx, "homedir", true, |result| {
-                    assert!(!result.is_empty()); // platform dependant
+                    assert!(!result.is_empty()); // platform dependent
                 })
                 .await;
             })
@@ -350,7 +350,7 @@ mod tests {
         test_async_with(|ctx| {
             Box::pin(async move {
                 run_test_return_string(&ctx, "hostname", true, |result| {
-                    assert!(!result.is_empty()); // platform dependant
+                    assert!(!result.is_empty()); // platform dependent
                 })
                 .await;
             })
@@ -364,7 +364,7 @@ mod tests {
         test_async_with(|ctx| {
             Box::pin(async move {
                 run_test_return_string(&ctx, "machine", true, |result| {
-                    assert!(!result.is_empty()); // platform dependant
+                    assert!(!result.is_empty()); // platform dependent
                 })
                 .await;
             })
@@ -407,7 +407,7 @@ mod tests {
         test_async_with(|ctx| {
             Box::pin(async move {
                 run_test_return_string(&ctx, "platform", true, |result| {
-                    assert!(!result.is_empty()); // platform dependant
+                    assert!(!result.is_empty()); // platform dependent
                 })
                 .await;
             })
@@ -420,7 +420,7 @@ mod tests {
         test_async_with(|ctx| {
             Box::pin(async move {
                 run_test_return_string(&ctx, "release", true, |result| {
-                    assert!(!result.is_empty()); // platform dependant
+                    assert!(!result.is_empty()); // platform dependent
                 })
                 .await;
             })
@@ -433,7 +433,7 @@ mod tests {
         test_async_with(|ctx| {
             Box::pin(async move {
                 run_test_return_string(&ctx, "tmpdir", true, |result| {
-                    assert!(!result.is_empty()); // platform dependant
+                    assert!(!result.is_empty()); // platform dependent
                 })
                 .await;
             })
@@ -447,7 +447,7 @@ mod tests {
         test_async_with(|ctx| {
             Box::pin(async move {
                 run_test_return_number(&ctx, "totalmem", |result| {
-                    assert!(result.is_number()); // platform dependant
+                    assert!(result.is_number()); // platform dependent
                 })
                 .await;
             })
@@ -474,7 +474,7 @@ mod tests {
         test_async_with(|ctx| {
             Box::pin(async move {
                 run_test_return_number(&ctx, "uptime", |result| {
-                    assert!(result.is_number()); // platform dependant
+                    assert!(result.is_number()); // platform dependent
                 })
                 .await;
             })
@@ -487,7 +487,7 @@ mod tests {
         test_async_with(|ctx| {
             Box::pin(async move {
                 run_test_return_string(&ctx, "version", true, |result| {
-                    assert!(!result.is_empty()); // platform dependant
+                    assert!(!result.is_empty()); // platform dependent
                 })
                 .await;
             })
